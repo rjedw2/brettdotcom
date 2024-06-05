@@ -1,4 +1,5 @@
 body {
+  background-color: #F8EDE0;
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
@@ -7,7 +8,118 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.Header {
+  display: flex;
+  flex-direction: row;
+  height: 10vh;
+  width: 100%;
+}
+
+.HeaderMasthead {
+  width: 60%;
+  text-align: left;
+  font-size: 32px;
+  margin: 20px;
+  cursor: pointer;
+  text-decoration: none;
+  color: black;
+}
+
+.HeaderLinks {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  width: 40%;
+  font-size: 20px;
+}
+
+.HeaderLinks>a {
+  margin: 20px;
+}
+
+.HeaderLink {
+  cursor: pointer;
+  text-decoration: none;
+  color: black;
+}
+
+.Page {
+  height: 85vh;
+}
+
+.HomePage {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid red;
+  margin: 20px;
+}
+
+.HomeBanner {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid black;
+  height: 40vh;
+}
+
+.HomeBannerPicture {
+  overflow: hidden;
+  width: 100%;
+}
+.HomeServicesList {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  justify-content: center;
+  border: 1px solid blue;
+}
+.HomeServicesList > div {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 30vh;
+}
+
+.ContactMeButton {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.AboutPage {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+
+}
+
+.AboutTextSection {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 40%;
+}
+
+.AboutTextSection>span {
+  margin: 20px;
+}
+
+.AboutTitleBlock {
+  font-size: 2em;
+}
+
+.AboutSummaryBlock {
+  font-size: 1.5em;
+}
+
+.AboutPictureSection {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.AboutPicture {
+  max-height: 200px;
 }
