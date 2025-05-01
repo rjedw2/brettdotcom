@@ -85,7 +85,7 @@ body {
   flex-direction: row;
   width: 100%;
   height: 50%;
-  justify-content: center;
+  justify-content: space-evenly;
 }
 .HomeServicesList > div {
   width: 50%;
@@ -94,14 +94,12 @@ body {
   justify-content: center;
   align-items: center;
 }
-.HomeServicesListAccordions {
-  width: 50%;
-  flex-direction: row;
+.HomeServicesTitle {
+  font-size: 2vw;
 }
-.HomeServicesListAccordions > Accordion {
-  width: 100%;
+.HomeServicesAccordion {
+ width: 50%;
 }
-
 .ContactMeButton {
   height: 20%;
   display: flex;
