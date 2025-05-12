@@ -171,6 +171,14 @@ body {
   height: auto;
 }
 
+.ServicesPage {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1vw;
+  height: 80vh;
+}
+
 .ServiceCards {
   display: flex;
   justify-content: space-evenly;
@@ -182,8 +190,9 @@ body {
   flex-direction: column;
   align-items: center;
   flex: 1;
+  justify-content: space-evenly;
 }
 
 .ServicePicture {
-  max-height: 200px;
+  height: 30vh;
 }
