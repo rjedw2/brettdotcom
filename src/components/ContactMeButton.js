@@ -1,10 +1,13 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 const ContactMeButton = () => {
   return (
-    <div className='ContactMeButton'>
+    <div className='ContactMeDiv'>
       <h1>Contact me for more information</h1>
-      <button>Contact Me</button>
+      <Link to="/contact" className="HeaderLink">
+        <button className='ContactMeButton'>Contact Me</button>
+      </Link>
     </div>
   )
 }
