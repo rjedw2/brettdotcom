@@ -135,7 +135,7 @@ body {
 .AboutTextSection {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: start;
   width: 40%;
 }
 
@@ -144,21 +144,31 @@ body {
 }
 
 .AboutTitleBlock {
-  font-size: 2em;
+  font-size: 4em;
 }
 
 .AboutSummaryBlock {
-  font-size: 1.5em;
+  font-size: 1.8em;
+}
+
+.AboutText {
+  font-size: 1.2em;
+}
+.AboutText > a {
+  color: black;
 }
 
 .AboutPictureSection {
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: space-around;
 }
 
 .AboutPicture {
-  max-height: 200px;
+  max-width: 250px;
+  max-height: 300px;
+  width: auto;
+  height: auto;
 }
 
 .ServiceCards {
