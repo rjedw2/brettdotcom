@@ -196,3 +196,22 @@ body {
 .ServicePicture {
   height: 30vh;
 }
+
+.ContactPage {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  width: 90vw;
+}
+
+.ContactPageSection {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+}
+.ContactForm {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  
+}
