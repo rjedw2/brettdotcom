@@ -43,6 +43,10 @@ body {
   color: black;
 }
 
+.currentlyActiveRoute {
+  text-decoration: underline;
+}
+
 .Page {
   height: 85vh;
   display: flex;
@@ -130,6 +134,8 @@ body {
 .AboutPage {
   flex-direction: row;
   justify-content: space-evenly;
+  padding-top: 5vh;
+  padding-bottom: 15vh;
 }
 
 .AboutTextSection {
@@ -162,6 +168,13 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: space-around;
+  width: 35%;
+}
+.AboutPicture:nth-child(odd){
+  align-self:flex-start;
+}
+.AboutPicture:nth-child(even){
+  align-self:flex-end;
 }
 
 .AboutPicture {
@@ -182,7 +195,7 @@ body {
 .ServiceCards {
   display: flex;
   justify-content: space-evenly;
-  height: 50%;
+  height: 50vh;
 }
 
 .ServiceCard {
@@ -191,6 +204,7 @@ body {
   align-items: center;
   flex: 1;
   justify-content: space-evenly;
+  padding: 20px;
 }
 
 .ServicePicture {

@@ -1,15 +1,15 @@
 import React from 'react'
-import {Link} from 'react-router-dom'
+import { NavLink } from 'react-router-dom'
 
 const Header = () => {
     return (
         <div>
             <header className="Header">
-                <Link to="/" className="HeaderMasthead">Brett Osburn Music</Link>
+                <NavLink to="/" className="HeaderMasthead">Brett Osburn Music</NavLink>
                 <span className="HeaderLinks">
-                    <Link to="/about" className="HeaderLink">About</Link>
-                    <Link to="/services" className="HeaderLink">Services</Link>
-                    <Link to="/contact" className="HeaderLink">Contact</Link>
+                    <NavLink to="/about" className={({ isActive }) => ["HeaderLink", isActive ? "currentlyActiveRoute" : ""].join(" ")}>About</NavLink>
+                    <NavLink to="/services" className={({ isActive }) => ["HeaderLink", isActive ? "currentlyActiveRoute" : ""].join(" ")}>Services</NavLink>
+                    <NavLink to="/contact" className={({ isActive }) => ["HeaderLink", isActive ? "currentlyActiveRoute" : ""].join(" ")}>Contact</NavLink>
                 </span>
             </header>
         </div>

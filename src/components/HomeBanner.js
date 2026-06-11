@@ -1,9 +1,9 @@
-import stock from '../assets/orchestraStockPhoto.jpeg'
+import photo from '../assets/OrchestraFull.jpg'
 
 const HomeBanner = () => {
     return (
         <div className='HomeBanner' background="">
-            <img src={stock} className='HomeBannerPicture' alt="" />
+            <img src={photo} className='HomeBannerPicture' alt="" />
             <div className='HomeBannerText'>Classical Musician in Austin</div>
         </div>
     )
