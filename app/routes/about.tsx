@@ -1,8 +1,16 @@
+import type { Route } from "./+types/home";
 import headshot from '../assets/headshot.jpg'
 import cardinal from '../assets/cardinalEnsemble.jpg'
 import lois from '../assets/acoLoisFinalConcert.jpg'
 
-const About = () => {
+export function meta({}: Route.MetaArgs) {
+  return [
+    { title: "Brett Osburn Music - About" },
+    { name: "description", content: "Brett Osburn Music - about" },
+  ];
+}
+
+export default function About() {
     return (
         <div className='AboutPage Page'>
             <div className='AboutTextSection'>
@@ -31,5 +39,3 @@ const About = () => {
         </div>
     )
 }
-
-export default About
