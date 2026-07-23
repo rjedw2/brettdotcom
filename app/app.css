@@ -7,7 +7,7 @@
 
 body {
   background-color: #F8EDE0;
-  margin: 0 1vw 25vh 0;
+  margin: 0 0 25vh 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
     sans-serif;
@@ -235,7 +235,15 @@ body {
   display: flex;
   flex-direction: row;
   justify-content: space-evenly;
-  width: 90vw;
+  /* width: 90vw; */
+}
+
+.ContactPageDescription {
+  font-size: 1.5rem;
+}
+
+.ContactPageDescription>h1 {
+  font-size: 5rem;
 }
 
 .ContactPageSection {
@@ -246,5 +254,11 @@ body {
 .ContactForm {
   display: flex;
   flex-direction: column;
+  justify-content: space-evenly;
   padding: 20px;
+}
+.ContactForm>input,textarea {
+  min-width: 20vw;
+  min-height: 5vh;
+  background: white;
 }

@@ -1,4 +1,5 @@
 import type { Route } from "./+types/home";
+import ContactForm from '../components/ContactForm'
 
 export function meta({ }: Route.MetaArgs) {
   return [
@@ -8,7 +9,7 @@ export function meta({ }: Route.MetaArgs) {
 }
 
 export default function Contact() {
-  const handleSubmit = (formData) => {
+  const handleSubmit = (formData: any) => {
     alert(`The name you entered was: ${JSON.stringify(formData)}`)
   }
   return (
@@ -19,21 +20,7 @@ export default function Contact() {
           please feel free to reach out and get the conversation started.</span>
       </div>
       <div className='ContactPageSection'>
-        <form action={handleSubmit} className='ContactForm'>
-          <label>First Name
-            <input type="text" name="firstName" />
-          </label>
-          <label>Last Name
-            <input type="text" name="lastName" />
-          </label>
-          <label>Email
-            <input type="text" name="email" />
-          </label>
-          <label>Message
-            <input type="text" name="message" />
-          </label>
-          <input type="submit" className='ContactMeButton' />
-        </form>
+        <ContactForm />
       </div>
     </div>
   )
